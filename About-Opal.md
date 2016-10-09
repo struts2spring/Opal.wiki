@@ -1,0 +1,1 @@
+Opal is a free and open source e-book library management application. It has a good user experience.
