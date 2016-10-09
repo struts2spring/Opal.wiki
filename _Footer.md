@@ -1,0 +1,1 @@
+Opal an advanced book management library. Version 0.1
